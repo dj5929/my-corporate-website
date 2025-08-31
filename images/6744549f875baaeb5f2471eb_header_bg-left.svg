@@ -1,0 +1,7 @@
+<svg width="444" height="222" viewBox="0 0 444 222" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="111" height="111" transform="matrix(-1 0 0 1 444 111)" fill="#F97232"/>
+<path d="M333 166.249C333 135.873 308.376 111 278 111V111C247.624 111 223 135.624 223 166V222H277.5C308.152 222 333 196.901 333 166.249V166.249Z" fill="#F579F1"/>
+<rect width="112" height="111" transform="matrix(-1 0 0 1 223 111)" fill="#5A48F4"/>
+<path d="M111 222H39C17.4609 222 0 204.539 0 183V111H111V222Z" fill="#F5D119"/>
+<path d="M0 111H111V0V0C49.6964 0 0 49.6964 0 111V111Z" fill="#F97232"/>
+</svg>

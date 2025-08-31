@@ -1,0 +1,237 @@
+[20-Jun-2025 05:55:31 UTC] PHP Parse error:  syntax error, unexpected '}', expecting end of file in /home/jsksyste/datasource.org.in/sendmail.php on line 32
+[23-Jun-2025 13:45:52 UTC] PHP Fatal error:  Uncaught PHPMailer\PHPMailer\Exception: You must provide at least one recipient email address. in /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php:1522
+Stack trace:
+#0 /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php(1460): PHPMailer\PHPMailer\PHPMailer->preSend()
+#1 /home/jsksyste/datasource.org.in/send_email.php(111): PHPMailer\PHPMailer\PHPMailer->send()
+#2 {main}
+  thrown in /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php on line 1522
+[23-Jun-2025 14:47:34 UTC] PHP Fatal error:  Uncaught PHPMailer\PHPMailer\Exception: You must provide at least one recipient email address. in /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php:1522
+Stack trace:
+#0 /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php(1460): PHPMailer\PHPMailer\PHPMailer->preSend()
+#1 /home/jsksyste/datasource.org.in/send_email.php(111): PHPMailer\PHPMailer\PHPMailer->send()
+#2 {main}
+  thrown in /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php on line 1522
+[23-Jun-2025 14:47:56 UTC] PHP Fatal error:  Uncaught PHPMailer\PHPMailer\Exception: You must provide at least one recipient email address. in /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php:1522
+Stack trace:
+#0 /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php(1460): PHPMailer\PHPMailer\PHPMailer->preSend()
+#1 /home/jsksyste/datasource.org.in/send_email.php(111): PHPMailer\PHPMailer\PHPMailer->send()
+#2 {main}
+  thrown in /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php on line 1522
+[23-Jun-2025 14:56:22 UTC] PHP Fatal error:  Uncaught PHPMailer\PHPMailer\Exception: You must provide at least one recipient email address. in /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php:1522
+Stack trace:
+#0 /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php(1460): PHPMailer\PHPMailer\PHPMailer->preSend()
+#1 /home/jsksyste/datasource.org.in/send_email.php(111): PHPMailer\PHPMailer\PHPMailer->send()
+#2 {main}
+  thrown in /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php on line 1522
+[24-Jun-2025 16:23:15 UTC] PHP Fatal error:  Uncaught PHPMailer\PHPMailer\Exception: You must provide at least one recipient email address. in /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php:1522
+Stack trace:
+#0 /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php(1460): PHPMailer\PHPMailer\PHPMailer->preSend()
+#1 /home/jsksyste/datasource.org.in/send_email.php(111): PHPMailer\PHPMailer\PHPMailer->send()
+#2 {main}
+  thrown in /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php on line 1522
+[29-Jun-2025 05:25:26 UTC] PHP Fatal error:  Uncaught PHPMailer\PHPMailer\Exception: You must provide at least one recipient email address. in /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php:1522
+Stack trace:
+#0 /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php(1460): PHPMailer\PHPMailer\PHPMailer->preSend()
+#1 /home/jsksyste/datasource.org.in/send_email.php(111): PHPMailer\PHPMailer\PHPMailer->send()
+#2 {main}
+  thrown in /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php on line 1522
+[29-Jun-2025 06:00:19 UTC] PHP Fatal error:  Uncaught PHPMailer\PHPMailer\Exception: You must provide at least one recipient email address. in /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php:1522
+Stack trace:
+#0 /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php(1460): PHPMailer\PHPMailer\PHPMailer->preSend()
+#1 /home/jsksyste/datasource.org.in/send_email.php(112): PHPMailer\PHPMailer\PHPMailer->send()
+#2 {main}
+  thrown in /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php on line 1522
+[29-Jun-2025 08:45:24 UTC] PHP Fatal error:  Uncaught PHPMailer\PHPMailer\Exception: SMTP Error: Could not authenticate. in /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php:2131
+Stack trace:
+#0 /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php(1942): PHPMailer\PHPMailer\PHPMailer->smtpConnect(Array)
+#1 /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php(1631): PHPMailer\PHPMailer\PHPMailer->smtpSend('Date: Sun, 29 J...', '<h1>You have re...')
+#2 /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php(1464): PHPMailer\PHPMailer\PHPMailer->postSend()
+#3 /home/jsksyste/datasource.org.in/send_email.php(112): PHPMailer\PHPMailer\PHPMailer->send()
+#4 {main}
+  thrown in /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php on line 2131
+[29-Jun-2025 08:46:08 UTC] PHP Fatal error:  Uncaught PHPMailer\PHPMailer\Exception: SMTP Error: Could not authenticate. in /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php:2131
+Stack trace:
+#0 /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php(1942): PHPMailer\PHPMailer\PHPMailer->smtpConnect(Array)
+#1 /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php(1631): PHPMailer\PHPMailer\PHPMailer->smtpSend('Date: Sun, 29 J...', '<h1>You have re...')
+#2 /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php(1464): PHPMailer\PHPMailer\PHPMailer->postSend()
+#3 /home/jsksyste/datasource.org.in/send_email.php(112): PHPMailer\PHPMailer\PHPMailer->send()
+#4 {main}
+  thrown in /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php on line 2131
+[29-Jun-2025 12:12:28 UTC] PHP Fatal error:  Uncaught PHPMailer\PHPMailer\Exception: SMTP Error: Could not authenticate. in /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php:2131
+Stack trace:
+#0 /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php(1942): PHPMailer\PHPMailer\PHPMailer->smtpConnect(Array)
+#1 /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php(1631): PHPMailer\PHPMailer\PHPMailer->smtpSend('Date: Sun, 29 J...', '<h1>You have re...')
+#2 /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php(1464): PHPMailer\PHPMailer\PHPMailer->postSend()
+#3 /home/jsksyste/datasource.org.in/send_email.php(112): PHPMailer\PHPMailer\PHPMailer->send()
+#4 {main}
+  thrown in /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php on line 2131
+[29-Jun-2025 12:27:59 UTC] PHP Fatal error:  Uncaught PHPMailer\PHPMailer\Exception: SMTP Error: Could not authenticate. in /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php:2131
+Stack trace:
+#0 /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php(1942): PHPMailer\PHPMailer\PHPMailer->smtpConnect(Array)
+#1 /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php(1631): PHPMailer\PHPMailer\PHPMailer->smtpSend('Date: Sun, 29 J...', '<h1>You have re...')
+#2 /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php(1464): PHPMailer\PHPMailer\PHPMailer->postSend()
+#3 /home/jsksyste/datasource.org.in/send_email.php(112): PHPMailer\PHPMailer\PHPMailer->send()
+#4 {main}
+  thrown in /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php on line 2131
+[29-Jun-2025 12:48:38 UTC] PHP Parse error:  syntax error, unexpected 'jsksystem99' (T_STRING) in /home/jsksyste/datasource.org.in/testmail.php on line 20
+[29-Jun-2025 13:39:34 UTC] PHP Parse error:  syntax error, unexpected '$mail' (T_VARIABLE) in /home/jsksyste/datasource.org.in/testmail.php on line 20
+[29-Jun-2025 13:46:12 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:46:12 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:46:12 UTC] PHP Fatal error:  require(): Failed opening required 'class.phpmailer.php' (include_path='.:/opt/alt/php70/usr/share/pear') in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:46:42 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:46:42 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:46:42 UTC] PHP Fatal error:  require(): Failed opening required 'class.phpmailer.php' (include_path='.:/opt/alt/php70/usr/share/pear') in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:47:00 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:47:00 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:47:00 UTC] PHP Fatal error:  require(): Failed opening required 'class.phpmailer.php' (include_path='.:/opt/alt/php70/usr/share/pear') in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:47:01 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:47:01 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:47:01 UTC] PHP Fatal error:  require(): Failed opening required 'class.phpmailer.php' (include_path='.:/opt/alt/php70/usr/share/pear') in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:02 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:02 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:02 UTC] PHP Fatal error:  require(): Failed opening required 'class.phpmailer.php' (include_path='.:/opt/alt/php70/usr/share/pear') in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:03 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:03 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:03 UTC] PHP Fatal error:  require(): Failed opening required 'class.phpmailer.php' (include_path='.:/opt/alt/php70/usr/share/pear') in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:03 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:03 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:03 UTC] PHP Fatal error:  require(): Failed opening required 'class.phpmailer.php' (include_path='.:/opt/alt/php70/usr/share/pear') in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:04 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:04 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:04 UTC] PHP Fatal error:  require(): Failed opening required 'class.phpmailer.php' (include_path='.:/opt/alt/php70/usr/share/pear') in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:04 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:04 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:04 UTC] PHP Fatal error:  require(): Failed opening required 'class.phpmailer.php' (include_path='.:/opt/alt/php70/usr/share/pear') in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:04 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:04 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:04 UTC] PHP Fatal error:  require(): Failed opening required 'class.phpmailer.php' (include_path='.:/opt/alt/php70/usr/share/pear') in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:05 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:05 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:05 UTC] PHP Fatal error:  require(): Failed opening required 'class.phpmailer.php' (include_path='.:/opt/alt/php70/usr/share/pear') in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:05 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:05 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:05 UTC] PHP Fatal error:  require(): Failed opening required 'class.phpmailer.php' (include_path='.:/opt/alt/php70/usr/share/pear') in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:05 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:05 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:05 UTC] PHP Fatal error:  require(): Failed opening required 'class.phpmailer.php' (include_path='.:/opt/alt/php70/usr/share/pear') in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:05 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:05 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:05 UTC] PHP Fatal error:  require(): Failed opening required 'class.phpmailer.php' (include_path='.:/opt/alt/php70/usr/share/pear') in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:23 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:23 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:23 UTC] PHP Fatal error:  require(): Failed opening required 'class.phpmailer.php' (include_path='.:/opt/alt/php70/usr/share/pear') in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:23 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:23 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:23 UTC] PHP Fatal error:  require(): Failed opening required 'class.phpmailer.php' (include_path='.:/opt/alt/php70/usr/share/pear') in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:24 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:24 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:24 UTC] PHP Fatal error:  require(): Failed opening required 'class.phpmailer.php' (include_path='.:/opt/alt/php70/usr/share/pear') in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:24 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:24 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:24 UTC] PHP Fatal error:  require(): Failed opening required 'class.phpmailer.php' (include_path='.:/opt/alt/php70/usr/share/pear') in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:24 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:24 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:24 UTC] PHP Fatal error:  require(): Failed opening required 'class.phpmailer.php' (include_path='.:/opt/alt/php70/usr/share/pear') in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:33 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:33 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:33 UTC] PHP Fatal error:  require(): Failed opening required 'class.phpmailer.php' (include_path='.:/opt/alt/php70/usr/share/pear') in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:34 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:34 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:48:34 UTC] PHP Fatal error:  require(): Failed opening required 'class.phpmailer.php' (include_path='.:/opt/alt/php70/usr/share/pear') in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:50:35 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:50:35 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:50:35 UTC] PHP Fatal error:  require(): Failed opening required 'class.phpmailer.php' (include_path='.:/opt/alt/php70/usr/share/pear') in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:52:07 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:52:07 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:52:07 UTC] PHP Fatal error:  require(): Failed opening required 'class.phpmailer.php' (include_path='.:/opt/alt/php70/usr/share/pear') in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:52:10 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:52:10 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:52:10 UTC] PHP Fatal error:  require(): Failed opening required 'class.phpmailer.php' (include_path='.:/opt/alt/php70/usr/share/pear') in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:53:11 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:53:11 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:53:11 UTC] PHP Fatal error:  require(): Failed opening required 'class.phpmailer.php' (include_path='.:/opt/alt/php70/usr/share/pear') in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:53:13 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:53:13 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:53:13 UTC] PHP Fatal error:  require(): Failed opening required 'class.phpmailer.php' (include_path='.:/opt/alt/php70/usr/share/pear') in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:53:14 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:53:14 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:53:14 UTC] PHP Fatal error:  require(): Failed opening required 'class.phpmailer.php' (include_path='.:/opt/alt/php70/usr/share/pear') in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:54:58 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:54:58 UTC] PHP Warning:  require(class.phpmailer.php): failed to open stream: No such file or directory in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[29-Jun-2025 13:54:58 UTC] PHP Fatal error:  require(): Failed opening required 'class.phpmailer.php' (include_path='.:/opt/alt/php70/usr/share/pear') in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[30-Jun-2025 05:42:13 UTC] PHP Fatal error:  Uncaught PHPMailer\PHPMailer\Exception: SMTP Error: Could not authenticate. in /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php:2131
+Stack trace:
+#0 /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php(1942): PHPMailer\PHPMailer\PHPMailer->smtpConnect(Array)
+#1 /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php(1631): PHPMailer\PHPMailer\PHPMailer->smtpSend('Date: Mon, 30 J...', '<h1>You have re...')
+#2 /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php(1464): PHPMailer\PHPMailer\PHPMailer->postSend()
+#3 /home/jsksyste/datasource.org.in/send_email.php(112): PHPMailer\PHPMailer\PHPMailer->send()
+#4 {main}
+  thrown in /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php on line 2131
+[30-Jun-2025 05:51:18 UTC] PHP Fatal error:  Uncaught PHPMailer\PHPMailer\Exception: SMTP Error: Could not authenticate. in /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php:2131
+Stack trace:
+#0 /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php(1942): PHPMailer\PHPMailer\PHPMailer->smtpConnect(Array)
+#1 /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php(1631): PHPMailer\PHPMailer\PHPMailer->smtpSend('Date: Mon, 30 J...', '<h1>You have re...')
+#2 /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php(1464): PHPMailer\PHPMailer\PHPMailer->postSend()
+#3 /home/jsksyste/datasource.org.in/send_email.php(112): PHPMailer\PHPMailer\PHPMailer->send()
+#4 {main}
+  thrown in /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php on line 2131
+[30-Jun-2025 06:25:17 UTC] PHP Fatal error:  Uncaught PHPMailer\PHPMailer\Exception: SMTP Error: Could not authenticate. in /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php:2131
+Stack trace:
+#0 /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php(1942): PHPMailer\PHPMailer\PHPMailer->smtpConnect(Array)
+#1 /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php(1631): PHPMailer\PHPMailer\PHPMailer->smtpSend('Date: Mon, 30 J...', '<h1>You have re...')
+#2 /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php(1464): PHPMailer\PHPMailer\PHPMailer->postSend()
+#3 /home/jsksyste/datasource.org.in/send_email.php(112): PHPMailer\PHPMailer\PHPMailer->send()
+#4 {main}
+  thrown in /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php on line 2131
+[30-Jun-2025 06:27:18 UTC] PHP Fatal error:  Uncaught PHPMailer\PHPMailer\Exception: SMTP Error: Could not authenticate. in /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php:2131
+Stack trace:
+#0 /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php(1942): PHPMailer\PHPMailer\PHPMailer->smtpConnect(Array)
+#1 /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php(1631): PHPMailer\PHPMailer\PHPMailer->smtpSend('Date: Mon, 30 J...', '<h1>You have re...')
+#2 /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php(1464): PHPMailer\PHPMailer\PHPMailer->postSend()
+#3 /home/jsksyste/datasource.org.in/send_email.php(112): PHPMailer\PHPMailer\PHPMailer->send()
+#4 {main}
+  thrown in /home/jsksyste/datasource.org.in/PHPMailer/PHPMailer.php on line 2131
+[30-Jun-2025 06:30:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function ni_set() in /home/jsksyste/datasource.org.in/testmail.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[30-Jun-2025 06:34:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function ni_set() in /home/jsksyste/datasource.org.in/testmail.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[30-Jun-2025 06:39:41 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function ni_set() in /home/jsksyste/datasource.org.in/testmail.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[30-Jun-2025 06:48:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function ni_set() in /home/jsksyste/datasource.org.in/testmail.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[30-Jun-2025 06:50:41 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function ni_set() in /home/jsksyste/datasource.org.in/testmail.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[30-Jun-2025 06:51:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function ni_set() in /home/jsksyste/datasource.org.in/testmail.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[30-Jun-2025 06:52:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function ni_set() in /home/jsksyste/datasource.org.in/testmail.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[30-Jun-2025 06:54:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function ni_set() in /home/jsksyste/datasource.org.in/testmail.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[30-Jun-2025 07:57:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function ni_set() in /home/jsksyste/datasource.org.in/testmail.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[30-Jun-2025 08:00:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function ni_set() in /home/jsksyste/datasource.org.in/testmail.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/jsksyste/datasource.org.in/testmail.php on line 2
+[30-Jun-2025 08:01:42 UTC] This is a test message for the PHP error log.
+[01-Jul-2025 08:42:33 UTC] PHP Parse error:  syntax error, unexpected '}', expecting ',' or ';' in /home/jsksyste/datasource.org.in/testmail.php on line 33
+[04-Jul-2025 09:45:40 UTC] PHP Parse error:  syntax error, unexpected 'foreach' (T_FOREACH), expecting ']' in /home/jsksyste/datasource.org.in/send_email.php on line 75
+[04-Jul-2025 09:49:17 UTC] PHP Parse error:  syntax error, unexpected 'foreach' (T_FOREACH), expecting ']' in /home/jsksyste/datasource.org.in/send_email.php on line 75
